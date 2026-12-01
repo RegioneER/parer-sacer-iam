@@ -112,8 +112,8 @@ public class UsrVLisUser implements Serializable {
             String nmUserid, String cdFisc, String nmRuoloDefault, String flAttivo,
             String flErrReplic, String nmSistemaVersante, String tipoUser, String nmEnteSiamAppart,
             BigDecimal idLastRichGestUser, String cdLastRichGestUser, String dsListaAzioni,
-            Date dtLastRichGestUser, String flAzioniEvase, String dsEmail,
-            String dsEmailSecondaria, String note) {
+            Date dtLastRichGestUser, String flAzioniEvase, String dsEmail, String dsEmailSecondaria,
+            String note) {
         this.idUserIam = idUserIam;
         this.nmCognomeUser = nmCognomeUser;
         this.nmNomeUser = nmNomeUser;

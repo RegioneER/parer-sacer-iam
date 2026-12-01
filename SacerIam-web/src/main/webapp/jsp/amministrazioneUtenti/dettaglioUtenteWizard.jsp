@@ -240,7 +240,7 @@
                               || (sessionScope['###_FORM_CONTAINER']['listaUtenti'].status eq 'update'))}">
                               <label class="slLabel wlbl forPwd" for="Cd_psw">Password</label>
                               <div class="containerLeft w2ctr">
-                                  <input id="Cd_psw" class="slText w60" type="password" value="${pswd}" name="Cd_psw" />
+                                  <input id="Cd_psw" class="slText w60" type="password" value="${pswd}" name="Cd_psw" autocomplete="new-password" />
                               </div>
                         </c:if>
 

@@ -110,7 +110,7 @@
 //                $.base64.utf8encode = true;				
                 var decodedString = $.base64.atob(valoreHelp, true);
                 if (valoreHelp.length > 0) {
-                    $('#helpDialog').html(decodedString).first().focus();
+                    $('#helpDialog').html(sanitizeHtmlPreview(decodedString)).first().focus();
                     $('#helpDialog').dialog("open");
                     $('#Preview_hidden_field').val("");
                 }

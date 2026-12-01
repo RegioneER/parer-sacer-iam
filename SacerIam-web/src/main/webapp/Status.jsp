@@ -187,17 +187,17 @@
     <body>
         <h1>Recupero dello status dell'applicazione</h1>
         <h2>Viene chiamata la servlet/ws <b>StatusMonitor</b></h2>
-        <form action="StatusMonitor" method="post" >
+        <form action="StatusMonitor" method="post" autocomplete="off">
             <div class="box">
 
                 <label>
                     <span>username</span>
-                    <input type="text" size="100" name="username" class="input-text"></input>
+                    <input type="text" size="100" name="username" class="input-text" autocomplete="username"></input>
                 </label>
 
                 <label>
                     <span>password</span>
-                    <input type="text" size="100" name="password" class="input-text"></input>
+                    <input type="password" size="100" name="password" class="input-text" autocomplete="current-password"></input>
                 </label>
 
                 <input class="green"  type="submit" value="Invio"></input>

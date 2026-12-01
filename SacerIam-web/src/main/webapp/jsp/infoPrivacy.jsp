@@ -29,9 +29,9 @@
                 }).done(function (data) {
                     var obj = jQuery.parseJSON(data.map[0].risposta);
                     if (obj.cdEsito === 'OK') {
-                        $('#infoPrivacyDiv').html(obj.blHelp).first().focus();
+                        $('#infoPrivacyDiv').html(sanitizeHtmlPreview(obj.blHelp)).first().focus();
                     } else {
-                        $('#infoPrivacyDiv').html(obj.dlErr).first().focus();
+                        $('#infoPrivacyDiv').text(obj.dlErr).first().focus();
                     }
                 }).fail(function () {
                     $('#infoPrivacyDiv').html('Errore di comunicazione con il server.');

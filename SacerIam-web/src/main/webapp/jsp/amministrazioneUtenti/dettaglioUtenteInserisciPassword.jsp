@@ -32,12 +32,12 @@
             <slf:fieldSet borderHidden="false">
                 <label class="slLabel wlbl" for="Cd_psw">Password</label>
                 <div class="containerLeft w2ctr">
-                    <input id="Cd_psw" class="slText w60" type="password" value="" name="Cd_psw" />
+                    <input id="Cd_psw" class="slText w60" type="password" value="" name="Cd_psw" autocomplete="new-password" />
                 </div>
                 <sl:newLine skipLine="true"/>
                 <label class="slLabel wlbl" for="Cd_psw_repeated">Conferma password</label>
                 <div class="containerLeft w2ctr">
-                    <input id="Cd_psw_repeated" class="slText w60" type="password" value="" name="Cd_psw_repeated" />
+                    <input id="Cd_psw_repeated" class="slText w60" type="password" value="" name="Cd_psw_repeated" autocomplete="new-password" />
                 </div>
             </slf:fieldSet>
             <sl:newLine skipLine="true" />

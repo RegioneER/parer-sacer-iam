@@ -11071,8 +11071,7 @@ public class AmministrazioneEntiConvenzionatiAction
                 IamParamApplicTableDescriptor.COL_CD_VERSIONE_APP_FINE);
 
         getForm().getConfiguration().getCd_versione_app_ini().setDecodeMap(mappaCdVersioniAppIni);
-        getForm().getConfiguration().getCd_versione_app_fine()
-                .setDecodeMap(mappaCdVersioniAppFine);
+        getForm().getConfiguration().getCd_versione_app_fine().setDecodeMap(mappaCdVersioniAppFine);
 
         getForm().getConfiguration().getCd_versione_app_ini()
                 .setValue(isValueInTable(cdVersioniAppIni,
@@ -11269,8 +11268,8 @@ public class AmministrazioneEntiConvenzionatiAction
                 getForm().getConfigurationDetail().getId_param_applic().getName()));
         row.setTiParamApplic(getRequest()
                 .getParameter(getForm().getConfigurationDetail().getTi_param_applic().getName()));
-        row.setTiGestioneParam(getRequest().getParameter(
-                getForm().getConfigurationDetail().getTi_gestione_param().getName()));
+        row.setTiGestioneParam(getRequest()
+                .getParameter(getForm().getConfigurationDetail().getTi_gestione_param().getName()));
         row.setNmParamApplic(getRequest()
                 .getParameter(getForm().getConfigurationDetail().getNm_param_applic().getName()));
         row.setDsParamApplic(getRequest()
@@ -11312,8 +11311,8 @@ public class AmministrazioneEntiConvenzionatiAction
                 || StringUtils.isBlank(row.getDsParamApplic())
                 || StringUtils.isBlank(row.getTiValoreParamApplic())
                 || StringUtils.isBlank(row.getCdVersioneAppIni())) {
-            getMessageBox().addError(
-                    "Almeno un parametro non ha tutti i campi obbligatori valorizzati");
+            getMessageBox()
+                    .addError("Almeno un parametro non ha tutti i campi obbligatori valorizzati");
             getMessageBox().setViewMode(ViewMode.plain);
         }
 
@@ -11326,15 +11325,13 @@ public class AmministrazioneEntiConvenzionatiAction
         }
 
         if ("1".equals(row.getFlAppartApplic()) && StringUtils.isBlank(dsValoreParamApplicValue)) {
-            getMessageBox().addError(
-                    "Attenzione: è necessario inserire il Valore applicativo");
+            getMessageBox().addError("Attenzione: è necessario inserire il Valore applicativo");
             getMessageBox().setViewMode(ViewMode.plain);
         }
 
         if (entiConvenzionatiEjb.checkParamApplic(row.getNmParamApplic(), row.getIdParamApplic())) {
-            getMessageBox().addError(
-                    "Attenzione: parametro " + row.getNmParamApplic()
-                            + " già presente nel sistema");
+            getMessageBox().addError("Attenzione: parametro " + row.getNmParamApplic()
+                    + " già presente nel sistema");
         }
 
         if (StringUtils.isNotBlank(row.getDsListaValoriAmmessi())
@@ -11366,8 +11363,7 @@ public class AmministrazioneEntiConvenzionatiAction
                 IamParamApplicTableDescriptor.COL_CD_VERSIONE_APP_FINE,
                 IamParamApplicTableDescriptor.COL_CD_VERSIONE_APP_FINE);
         getForm().getConfiguration().getCd_versione_app_ini().setDecodeMap(mappaCdVersioniAppIni);
-        getForm().getConfiguration().getCd_versione_app_fine()
-                .setDecodeMap(mappaCdVersioniAppFine);
+        getForm().getConfiguration().getCd_versione_app_fine().setDecodeMap(mappaCdVersioniAppFine);
 
         getForm().getConfiguration().getTi_gestione_param_combo()
                 .setDecodeMap(ComboGetter.getMappaTiGestioneParam());
@@ -12230,8 +12226,8 @@ public class AmministrazioneEntiConvenzionatiAction
 
     private void obfuscatePasswordParamApplic(IamParamApplicRowBean rowBean) {
         if (rowBean == null
-                || !it.eng.saceriam.web.util.Constants.ComboValueParamentersType.PASSWORD
-                        .name().equals(rowBean.getTiValoreParamApplic())) {
+                || !it.eng.saceriam.web.util.Constants.ComboValueParamentersType.PASSWORD.name()
+                        .equals(rowBean.getTiValoreParamApplic())) {
             return;
         }
 
@@ -12356,8 +12352,8 @@ public class AmministrazioneEntiConvenzionatiAction
 
     @Override
     public void filterInactiveRecordsParametriAmministrazioneAmbienteList() throws EMFError {
-        BigDecimal idAmbiente = getForm().getListaAmbientiEntiConvenzionati()
-                .getTable().getCurrentRow().getBigDecimal("id_ambiente_ente_convenz");
+        BigDecimal idAmbiente = getForm().getListaAmbientiEntiConvenzionati().getTable()
+                .getCurrentRow().getBigDecimal("id_ambiente_ente_convenz");
         boolean filterValid = getForm().getParametriAmministrazioneAmbienteList()
                 .isFilterValidRecords();
         try {
@@ -12373,8 +12369,8 @@ public class AmministrazioneEntiConvenzionatiAction
 
     @Override
     public void filterInactiveRecordsParametriConservazioneAmbienteList() throws EMFError {
-        BigDecimal idAmbiente = getForm().getListaAmbientiEntiConvenzionati()
-                .getTable().getCurrentRow().getBigDecimal("id_ambiente_ente_convenz");
+        BigDecimal idAmbiente = getForm().getListaAmbientiEntiConvenzionati().getTable()
+                .getCurrentRow().getBigDecimal("id_ambiente_ente_convenz");
         boolean filterValid = getForm().getParametriConservazioneAmbienteList()
                 .isFilterValidRecords();
         try {
@@ -12390,8 +12386,8 @@ public class AmministrazioneEntiConvenzionatiAction
 
     @Override
     public void filterInactiveRecordsParametriGestioneAmbienteList() throws EMFError {
-        BigDecimal idAmbiente = getForm().getListaAmbientiEntiConvenzionati()
-                .getTable().getCurrentRow().getBigDecimal("id_ambiente_ente_convenz");
+        BigDecimal idAmbiente = getForm().getListaAmbientiEntiConvenzionati().getTable()
+                .getCurrentRow().getBigDecimal("id_ambiente_ente_convenz");
         boolean filterValid = getForm().getParametriGestioneAmbienteList().isFilterValidRecords();
         try {
 

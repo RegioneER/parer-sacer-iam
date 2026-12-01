@@ -19,7 +19,8 @@
 <%@ include file="../../include.jsp"%>
 
 <sl:html>
-    <sl:head title="Ricerca note di rilascio" ></sl:head>
+    <sl:head title="Ricerca note di rilascio" >
+    </sl:head>
     <sl:body>
         <c:if test="${(sessionScope['###_FORM_CONTAINER']['listaNoteRilascio'].status eq 'view') && !(sessionScope['###_FORM_CONTAINER']['listaNoteRilascio'].table['empty'])}">
             <c:set var="legend" value="Novità della versione ${sessionScope['###_FORM_CONTAINER']['dettaglioNoteRilascio']['cd_versione'].value} del ${sessionScope['###_FORM_CONTAINER']['dettaglioNoteRilascio']['dt_versione'].value}" />
@@ -56,7 +57,8 @@
                 </c:when>
                 <c:otherwise>
                     <slf:fieldSet legend="${legend}">
-                        <p style="text-align:left; word-wrap: break-word;"><c:out value="${infoDaMostrare}" escapeXml="false" />                   
+                        <p style="text-align:left; word-wrap: break-word;" data-html-preview="info-da-mostrare"></p>
+                        <textarea class="displayNone" data-html-source="info-da-mostrare" aria-hidden="true"><c:out value="${infoDaMostrare}" /></textarea>
                     </slf:fieldSet>
                 </c:otherwise>
             </c:choose>
